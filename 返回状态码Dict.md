@@ -8,6 +8,7 @@
 - -1005: Code换取SessionKey失败
 - -1006: SessionKey写入失败
 - -1007: 需要管理员权限
+- -1008: 在调用login GET后，Code换取SessionKey成功，但没有找到对应的learner
 
 
 # Graph API相关错误
